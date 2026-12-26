@@ -1,6 +1,7 @@
 # RCIPC
 
-### Modeling Rumination using Regularized Regression, Explainable AI, and Causal Discovery
+### Modeling Rumination and Causal Interpretations of its Psychological Correlates via Regularized Regression, XAI, and PCMCI
+
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Machine
